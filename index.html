@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember & Oak — Wood-Fired Kitchen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <header class="nav">
+    <div class="nav__logo">Ember <span>&amp;</span> Oak</div>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--outline">Reserve a Table</a>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Wood-Fired Kitchen · Est. 2019</p>
+      <h1 class="hero__headline">Food cooked<br /><em>over real fire.</em></h1>
+      <p class="hero__sub">Every dish at Ember &amp; Oak starts with a single question: what does this ingredient taste like at its best? The answer is almost always flame.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">See the Menu</a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero__badge">
+      <span class="hero__badge-text">Open<br />Tue – Sun<br />5 PM – 11 PM</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="about__image-col">
+      <div class="about__img-block about__img-block--top"></div>
+      <div class="about__img-block about__img-block--bottom"></div>
+    </div>
+    <div class="about__text-col">
+      <p class="section-label">Our Philosophy</p>
+      <h2 class="section-heading">The hearth is the heart of the kitchen.</h2>
+      <p>We built our kitchen around a custom 6-foot wood-burning hearth. No gas burners, no shortcuts — just oak, cherry wood, and the cooks who've spent years learning what each flame needs.</p>
+      <p>Our menu changes every eight weeks, following what grows nearby and what we're genuinely excited to cook. Regulars tell us no two visits feel alike. We take that as the highest compliment.</p>
+      <div class="about__stats">
+        <div class="about__stat">
+          <span class="about__stat-num">6 ft</span>
+          <span class="about__stat-label">Open hearth</span>
+        </div>
+        <div class="about__stat">
+          <span class="about__stat-num">12</span>
+          <span class="about__stat-label">Seasonal dishes</span>
+        </div>
+        <div class="about__stat">
+          <span class="about__stat-num">100%</span>
+          <span class="about__stat-label">Local sourcing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MENU ── -->
+  <section class="menu" id="menu">
+    <div class="menu__header">
+      <p class="section-label">Current Menu</p>
+      <h2 class="section-heading">What's on the fire tonight.</h2>
+    </div>
+
+    <div class="menu__grid">
+
+      <div class="menu__category">
+        <h3 class="menu__cat-title">Starters</h3>
+        <div class="menu__items">
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Charred Leek Soup</span>
+              <span class="menu__item-desc">crème fraîche, chive oil, rye crumble</span>
+            </div>
+            <span class="menu__item-price">₹680</span>
+          </div>
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Wood-Roasted Beets</span>
+              <span class="menu__item-desc">whipped goat cheese, hazelnut, honey vinegar</span>
+            </div>
+            <span class="menu__item-price">₹720</span>
+          </div>
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Ember Flatbread</span>
+              <span class="menu__item-desc">smoked ricotta, fire-roasted tomato, basil</span>
+            </div>
+            <span class="menu__item-price">₹580</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__category">
+        <h3 class="menu__cat-title">Mains</h3>
+        <div class="menu__items">
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Oak-Smoked Duck Breast</span>
+              <span class="menu__item-desc">plum jus, roasted fennel, crispy duck fat potatoes</span>
+            </div>
+            <span class="menu__item-price">₹1,950</span>
+          </div>
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Hearth-Grilled Seabass</span>
+              <span class="menu__item-desc">lemon butter, samphire, charred corn relish</span>
+            </div>
+            <span class="menu__item-price">₹1,780</span>
+          </div>
+          <div class="menu__item menu__item--veg">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Whole Roasted Celeriac <span class="menu__veg-tag">V</span></span>
+              <span class="menu__item-desc">aged miso butter, pickled walnuts, herb salad</span>
+            </div>
+            <span class="menu__item-price">₹1,320</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__category">
+        <h3 class="menu__cat-title">Desserts</h3>
+        <div class="menu__items">
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Smoked Dark Chocolate Pot</span>
+              <span class="menu__item-desc">sea salt caramel, candied hazelnut</span>
+            </div>
+            <span class="menu__item-price">₹620</span>
+          </div>
+          <div class="menu__item">
+            <div class="menu__item-info">
+              <span class="menu__item-name">Grilled Stone Fruit</span>
+              <span class="menu__item-desc">mascarpone, almond crumble, vanilla honey</span>
+            </div>
+            <span class="menu__item-price">₹540</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section class="gallery" id="gallery">
+    <p class="section-label" style="text-align:center;">The Space</p>
+    <h2 class="section-heading" style="text-align:center;">Built for the meal. Not the photo.</h2>
+    <div class="gallery__grid">
+      <div class="gallery__cell gallery__cell--1"></div>
+      <div class="gallery__cell gallery__cell--2"></div>
+      <div class="gallery__cell gallery__cell--3"></div>
+      <div class="gallery__cell gallery__cell--4"></div>
+      <div class="gallery__cell gallery__cell--5"></div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT / RESERVATION ── -->
+  <section class="contact" id="contact">
+    <div class="contact__left">
+      <p class="section-label">Find Us</p>
+      <h2 class="section-heading">Come hungry.<br />Leave late.</h2>
+      <div class="contact__details">
+        <div class="contact__detail-row">
+          <span class="contact__detail-label">Address</span>
+          <span>14 Firewood Lane, Hauz Khas Village, New Delhi 110016</span>
+        </div>
+        <div class="contact__detail-row">
+          <span class="contact__detail-label">Hours</span>
+          <span>Tuesday – Sunday · 5 PM to 11 PM<br />Closed Mondays</span>
+        </div>
+        <div class="contact__detail-row">
+          <span class="contact__detail-label">Phone</span>
+          <span>+91 98100 00000</span>
+        </div>
+        <div class="contact__detail-row">
+          <span class="contact__detail-label">Email</span>
+          <span>hello@emberandoak.in</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact__right">
+      <p class="section-label">Reserve</p>
+      <h3 class="contact__form-title">Book your table</h3>
+      <div class="form">
+        <div class="form__row">
+          <div class="form__field">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Arjun" />
+          </div>
+          <div class="form__field">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Sharma" />
+          </div>
+        </div>
+        <div class="form__field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="arjun@example.com" />
+        </div>
+        <div class="form__row">
+          <div class="form__field">
+            <label for="date">Date</label>
+            <input type="date" id="date" />
+          </div>
+          <div class="form__field">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option>1 guest</option>
+              <option selected>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5+ guests</option>
+            </select>
+          </div>
+        </div>
+        <div class="form__field">
+          <label for="note">Special requests</label>
+          <textarea id="note" rows="3" placeholder="Dietary needs, celebrations, etc."></textarea>
+        </div>
+        <button class="btn btn--primary btn--full">Confirm Reservation</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer__brand">Ember <span>&amp;</span> Oak</div>
+    <p class="footer__copy">© 2026 Ember &amp; Oak. All rights reserved. · Hauz Khas Village, New Delhi</p>
+    <div class="footer__links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Zomato</a>
+    </div>
+  </footer>
+
+</body>
+</html>
